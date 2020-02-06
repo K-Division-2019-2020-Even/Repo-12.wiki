@@ -11,4 +11,6 @@
 |7.|Movement of the slider and cylinder stops|
 |8.|Indication for the completion of the process|
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Function%20Tree.png)
+
 
