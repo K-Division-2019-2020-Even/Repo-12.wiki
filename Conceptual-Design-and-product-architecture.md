@@ -10,3 +10,5 @@
 |6.|Writing the alphabet neatly and accurately on the cylindrical surface|
 |7.|Movement of the slider and cylinder stops|
 |8.|Indication for the completion of the process|
+
+
