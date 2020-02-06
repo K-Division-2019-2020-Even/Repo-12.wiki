@@ -29,5 +29,7 @@
 
 # 2.5 Establishing Means-Morphological Chart
 
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/morph%20chart.png)
+
 
 
