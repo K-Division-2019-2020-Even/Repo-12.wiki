@@ -11,11 +11,23 @@
 |7.|Movement of the slider and cylinder stops|
 |8.|Indication for the completion of the process|
 
-# 2.2 Function Tree
+# 2.2 Sub systems
+|SL.NO|Subsystem|
+|------|--------|
+|1.|Pen holding unit|
+|2.|Movement control unit|
+|3.|Indication unit|
+|4.|Drawing unit|
+|5.|Processing unit|
+
+
+# 2.3 Function Tree
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Function%20Tree.png)
 
-# 2.3 Function Cluster
+# 2.4 Function Cluster
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Function%20Cluster.png)
 
+# 2.5 Establishing Means-Morphological Chart
 
 
 
