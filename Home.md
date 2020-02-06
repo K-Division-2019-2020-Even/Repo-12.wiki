@@ -1,8 +1,21 @@
+##  Assigning Weightage for the stated Objectives
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
-|Design||
-| Ease of use  | |
-| Portability| | 
-|Use of standard parts | |
-|Cost | |
-| | |
+|Design|9|
+| Ease of use  | 7|
+| Portability|4 | 
+|Use of standard parts | 4|
+|Cost |2|
+
+
+## PUGH Chart
+|Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|---------|---------|-------------|-------------|-------------|-------------|
+|Design|9 |Datum|++ | -|0 |
+|Ease of Use| 7|Datum |-|--| +|
+|Portability|5 |Datum |+ |+ |++|
+|Use of standard parts|4 |Datum |++|-|+|
+|Cost|2 |Datum |+|-| +|
+|+Score| | | | | |
+|-Score| | | | | |
+|Total| | | | | |
