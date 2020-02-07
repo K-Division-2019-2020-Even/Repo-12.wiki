@@ -19,11 +19,11 @@
 |2.|Movement control unit|
 |3.|Indication unit|
 |4.|Drawing unit|
-|5.|Processing unit|
+
 
 
 # 2.3 Function Tree
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Function%20Tree.png)
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/2020-02-07%20(10).png)
  ###  Fig 1:Function tree for drawing bot
 
 # 2.4 Function Cluster
