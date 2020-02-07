@@ -42,8 +42,8 @@
 | |Use of standard parts |- |The parts should be modified as according to the machine requirement and the users choice  |
 | |Cost | -| |
 |Concept 4 | | | |
-| |Design  |0 | |
-| |Ease of use |+ | |
-| |Portability | ++| |
-| |Use of standard parts |+ | |
-| |Cost | +| |
+| |Design  |0 |Design is very much common and is not so innovative  |
+| |Ease of use |+ |Comparitively handling is easy |
+| |Portability | ++|It is light weighted device|
+| |Use of standard parts |+ | compartively we are using more standard parts|
+| |Cost | +|As we are using standard parts  cost is low |
