@@ -33,7 +33,7 @@
 # 2.5 Establishing Means-Morphological Chart
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/morph%20chart.png)
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/morph%202.png)
+
 ###  Fig 3:Morphological Chart
 
 # 2.6 Concept Generation
