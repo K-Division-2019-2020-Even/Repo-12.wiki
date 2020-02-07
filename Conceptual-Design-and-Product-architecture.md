@@ -75,7 +75,6 @@
 |+Score| |0 |33| 5|23 |
 |-Score| | 0|0| 29|0 |
 |Total| | 0| 33|-24 | 23|
-### Design Selected - Concept 2
 
  ## 2.7.3 Justification
 |Concepts|Objectives|Score given|Justification|
