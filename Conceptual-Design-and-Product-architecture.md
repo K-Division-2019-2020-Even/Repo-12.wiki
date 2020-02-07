@@ -2,6 +2,8 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_1.jpg)
 ## Concept 2
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_2.jpg)
+## Concept 3
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_3.jpg)
 
 
 
