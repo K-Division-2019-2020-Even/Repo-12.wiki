@@ -12,13 +12,13 @@
 |Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |---------|---------|-------------|-------------|-------------|-------------|
 |Design|9 |Datum|++ | -|0 |
-|Ease of Use| 7|Datum |-|--| +|
-|Portability|5 |Datum |+ |+ |++|
+|Ease of Use| 7|Datum |0|--| +|
+|Portability|5 |Datum |+ |+|+|
 |Use of standard parts|4 |Datum |++|-|+|
 |Cost|2 |Datum |+|-| +|
-|+Score| |0 |33|29|23 |
-|-Score| | 0|7|5 |0 |
-|Total| | 0| 26|24 | 23|
+|+Score| |0 |33| 5|23 |
+|-Score| | 0|0| 29|0 |
+|Total| | 0| 33|-24 | 23|
 
  ## Justification
 |Concepts|Objectives|Score given|Justification|
@@ -30,16 +30,16 @@
 | |Use of standard parts |Datum | |
 | |Cost|Datum | |
 |Concept 2| | | |
-| |Design  | ++| |
-| | Ease of use|- | |
-| |Portability | +| |
-| |Use of standard parts |++ | |
-| |Cost | +| |
+| |Design  | ++|The out look of the device is good and essentially it is a flat-bed plotter rolled up into a drum|
+| | Ease of use|0 |Simple to start the machine and later it indicates the completion of the process |
+| |Portability | +|Since it is not bulky and heavy hence portable |
+| |Use of standard parts |++ |Simple hand tools are required which are readily available in stores|
+| |Cost | +|Since there is no need for the modification of the tools and made using simple tools the cost will be reduced|
 |Concept 3 | | | |
-| |Design  | -| |
+| |Design  | -|The wire connections are not enclosed hence it looks untidy |
 | |Ease of use |-- | |
-| |Portability | +| |
-| |Use of standard parts |- | |
+| |Portability | +| Machine do not requires any bulky tools it is portable|
+| |Use of standard parts |- |The parts should be modified as according to the machine requirement and the users choice  |
 | |Cost | -| |
 |Concept 4 | | | |
 | |Design  |0 | |
