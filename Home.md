@@ -16,6 +16,6 @@
 |Portability|5 |Datum |+ |+ |++|
 |Use of standard parts|4 |Datum |++|-|+|
 |Cost|2 |Datum |+|-| +|
-|+Score| | | | | |
-|-Score| | | | | |
-|Total| | | | | |
+|+Score| |0 |33|29|23 |
+|-Score| | 0|7|5 |0 |
+|Total| | 0| 26|24 | 23|
