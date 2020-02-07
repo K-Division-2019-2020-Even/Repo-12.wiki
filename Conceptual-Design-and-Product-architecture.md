@@ -1,11 +1,6 @@
-## Concept 1
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_1.jpg)
-## Concept 2
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_2.jpg)
-## Concept 3
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_3.jpg)
-## Concept 4
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_4.jpg)
+
+
+
 
 
 
@@ -42,6 +37,21 @@
 # 2.5 Establishing Means-Morphological Chart
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/morph%20chart.png)
+
+# 2.6 Concept Generation
+
+## 2.6.1 Concept 1
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_1.jpg)
+
+## 2.6.2 Concept 2
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_2.jpg)
+
+## 2.6.3 Concept 3
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_3.jpg)
+
+## 2.6.4 Concept 4
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/New%20Doc%202020-02-06%2017.00.14_4.jpg)
+
 
 
 
