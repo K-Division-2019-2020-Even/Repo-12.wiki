@@ -92,10 +92,10 @@
 | |Cost | +|Since there is no need for the modification of the tools and made using simple tools the cost will be reduced|
 |Concept 3 | | | |
 | |Design  | -|The wire connections are not enclosed hence it looks untidy |
-| |Ease of use |-- | |
+| |Ease of use |-- |The machine is not freely standing and has more clustered wire connections  |
 | |Portability | +| Machine do not requires any bulky tools it is portable|
 | |Use of standard parts |- |The parts should be modified as according to the machine requirement and the users choice  |
-| |Cost | -| |
+| |Cost | -| Due to the modification the cost increases|
 |Concept 4 | | | |
 | |Design  |0 | |
 | |Ease of use |+ | |
