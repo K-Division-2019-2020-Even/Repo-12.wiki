@@ -24,20 +24,26 @@
 |Concepts|Objectives|Score given|Justification|
 |--------|----------|-----------|-------------|
 |Concept 1| | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| |Design | Datum| |
+| |Ease of use | Datum| |
+| |Portability|Datum| |
+| |Use of standard parts |Datum | |
+| |Cost|Datum | |
+|Concept 2| | | |
+| |Design  | ++| |
+| | Ease of use|- | |
+| |Portability | +| |
+| |Use of standard parts |++ | |
+| |Cost | +| |
+|Concept 3 | | | |
+| |Design  | -| |
+| |Ease of use |-- | |
+| |Portability | +| |
+| |Use of standard parts |- | |
+| |Cost | -| |
+|Concept 4 | | | |
+| |Design  |0 | |
+| |Ease of use |+ | |
+| |Portability | ++| |
+| |Use of standard parts |+ | |
+| |Cost | +| |
