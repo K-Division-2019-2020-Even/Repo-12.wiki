@@ -27,6 +27,7 @@
  ###  Fig 1:Function tree for drawing bot
 
 # 2.4 Function Cluster
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/2020-02-07%20(9).png)
 
  ###  Fig 2:Function clustering
 
