@@ -1,6 +1,8 @@
 
 # 3D Design
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Screenshot%20(13).png)
+## Pen holding unit
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/pen%20holding.png)
 # Circuit diagram
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Screenshot%20(15).png)
 # Flow chart
