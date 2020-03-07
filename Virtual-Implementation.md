@@ -14,7 +14,7 @@
 ## Arduino Board
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/arduino.png)
 ## Stepper Motor
-![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/arduino.png)
+![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/stepper%20motor.png)
 # Circuit diagram
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Screenshot%20(15).png)
 # Flow chart
