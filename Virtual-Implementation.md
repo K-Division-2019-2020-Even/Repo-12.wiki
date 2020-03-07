@@ -11,7 +11,7 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/servo%20motor.png)
 ## Linear Drive
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/linera%20drive.png)
-##Arduino Board
+## Arduino Board
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/arduino.png)
 # Circuit diagram
 ![](https://github.com/K-Division-2019-2020-Even/Repo-12/blob/master/Screenshot%20(15).png)
