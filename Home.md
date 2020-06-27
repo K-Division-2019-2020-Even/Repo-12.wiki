@@ -43,7 +43,7 @@
 | |Cost | -| |
 |Concept 4 | | | |
 | |Design  |0 |Design is very much common and is not so innovative  |
-| |Ease of use |+ |Comparitively handling is easy |
+| |Ease of use |+ |Comparatively handling is easy |
 | |Portability | ++|It is light weighted device|
-| |Use of standard parts |+ | compartively we are using more standard parts|
+| |Use of standard parts |+ | comparatively we are using more standard parts|
 | |Cost | +|As we are using standard parts  cost is low |
